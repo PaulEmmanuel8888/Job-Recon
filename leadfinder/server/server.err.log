@@ -1,0 +1,4 @@
+testConnection: error Error: The server does not support SSL connections
+    at C:\Users\User\Desktop\Github Projects\Job-Recon\leadfinder\server\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async testConnection (file:///C:/Users/User/Desktop/Github%20Projects/Job-Recon/leadfinder/server/db.js:13:17)
