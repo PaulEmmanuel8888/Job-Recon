@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "dev": "nodemon index.js"
+    "dev": "nodemon index.js",
+    "migrate": "node server/migrate.js",
+    "test:fetch": "node testFetch.js"
   },
   "keywords": [],
   "author": "",
